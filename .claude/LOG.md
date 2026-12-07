@@ -2,6 +2,12 @@
 
 One short entry per session. Newest at the top. Only add, never rewrite old entries.
 
+## 2026-12-07 (2)
+- Did: user sent the desk bin zip (bin, clamp, screw, pad STLs, bin STEP, bin_model.py CadQuery script, before/after and cross section pictures). Saved files to `work/side-projects/desk-bin/`, pictures to `sources/images/desk-bin/`
+- Did: made renders of each STL with three.js (the matplotlib ones had see through faces), wrote `work/side-projects/desk-bin.md` from the file sizes and the script, added a Desk Bin section to the Side Projects page
+- Noted: main bin mesh is watertight apart from 4 stray tiny triangles. bin.stl is saved standing on its end
+- Checked: 1440 and 390px, no sideways scroll, all images load, no JS errors
+
 ## 2026-12-07
 - Did: saved 3 new photos: finished printed chess board folded (`sources/images/chess-board/`), finished Chinese frame front and back with black paper (`sources/images/chinese-frame/`). The sanding photo was the same one already in the repo, not added again
 - Did: Book Chess Board page has a new chapter "5. Board" with the photo, plan tables (home and chess page) now say board done, pieces being modeled. Home "right now" note updated

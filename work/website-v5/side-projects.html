@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Side Projects | Ryan's DT Portfolio</title>
-<meta name="description" content="Side projects made alongside my DT work: a wood frame for our Chinese class poster, a desk clamp trash holder for used tissues made in Fusion 360, and fixing a classmate's bear model in Blender.">
+<meta name="description" content="Side projects made alongside my DT work: a wood frame for our Chinese class poster, a desk clamp trash holder for used tissues made in Fusion 360, a desk bin with a bottle holder, and fixing a classmate's bear model in Blender.">
 <link rel="canonical" href="https://rywnswn.github.io/DT-Portfolio/side-projects.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ryan's DT Portfolio">
 <meta property="og:title" content="Side Projects | Ryan's DT Portfolio">
-<meta property="og:description" content="Side projects made alongside my DT work: a wood frame for our Chinese class poster, a desk clamp trash holder for used tissues made in Fusion 360, and fixing a classmate's bear model in Blender.">
+<meta property="og:description" content="Side projects made alongside my DT work: a wood frame for our Chinese class poster, a desk clamp trash holder for used tissues made in Fusion 360, a desk bin with a bottle holder, and fixing a classmate's bear model in Blender.">
 <meta property="og:url" content="https://rywnswn.github.io/DT-Portfolio/side-projects.html">
 <meta property="og:image" content="https://rywnswn.github.io/DT-Portfolio/images/trash-holder/v1-fusion.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -245,6 +245,78 @@
         </div>
       </article>
 
+      <article id="desk-bin" aria-labelledby="desk-bin-title">
+        <h2 id="desk-bin-title">Desk Bin <span class="tag doing">Modeled</span></h2>
+        <p>
+          The brand new trash thing for my desk. Like the trash holder, it
+          clamps onto the edge of the desk. It has a trash section and a round
+          hole for a bottle.
+        </p>
+        <div class="cols">
+          <figure>
+            <img src="images/desk-bin/bin-render.jpg" alt="3D render of the desk bin: a long rounded box with a big open trash section on one side and a round bottle hole on the other, with two rails running along the back." width="1200" height="900" loading="lazy">
+            <figcaption>The bin. Trash section on the left, bottle hole on the right.</figcaption>
+          </figure>
+          <section>
+            <h3>The parts</h3>
+            <ul>
+              <li>Bin: about 230 mm wide, 110 mm tall and 90 mm deep</li>
+              <li>Bottle hole: 78 mm across and 60 mm deep</li>
+              <li>A hooked lip and a rib run along the back</li>
+              <li>Clamp: a C shape that goes over the desk edge, with a threaded hole in the bottom arm</li>
+              <li>Screw with a bumpy head so it is easy to twist by hand, and a round pad on the tip</li>
+              <li>Made for a 1 inch (25.4 mm) thick desk</li>
+            </ul>
+          </section>
+        </div>
+        <div class="gallery">
+          <figure>
+            <img src="images/desk-bin/bin-back-render.jpg" alt="3D render of the back of the desk bin, showing the hooked lip along the top edge and a second rib lower down." width="1200" height="900" loading="lazy">
+            <figcaption>The back, with the lip and rib</figcaption>
+          </figure>
+          <figure>
+            <img src="images/desk-bin/clamp-render.jpg" alt="3D render of the clamp: a C shape with a flat top arm, a bottom arm with a threaded hole, and a hook on the back." width="1200" height="900" loading="lazy">
+            <figcaption>The clamp</figcaption>
+          </figure>
+          <figure>
+            <img src="images/desk-bin/screw-render.jpg" alt="3D render of the screw: a thread about 60 mm long with a round bumpy head at the bottom." width="1200" height="900" loading="lazy">
+            <figcaption>The screw</figcaption>
+          </figure>
+          <figure>
+            <img src="images/desk-bin/pad-render.jpg" alt="3D render of the pad: a flat round disc with a hole in the middle." width="1200" height="900" loading="lazy">
+            <figcaption>The pad for the tip of the screw</figcaption>
+          </figure>
+        </div>
+        <div class="cols">
+          <figure>
+            <img src="images/desk-bin/bin-before-after.png" alt="Two renders of the desk bin side by side, labelled before with 3 mm walls and after with 2 mm walls. They look almost the same." width="1440" height="720" loading="lazy">
+            <figcaption>Before and after: walls went from 3 mm to 2 mm</figcaption>
+          </figure>
+          <figure>
+            <img src="images/desk-bin/bin-cross-sections.png" alt="Six cross section drawings comparing the original bin in orange with the new bin in blue: cuts through the bottle block and the trash section, showing the thinner walls of the new one." width="1170" height="650" loading="lazy">
+            <figcaption>Cross sections, original in orange and new in blue</figcaption>
+          </figure>
+        </div>
+        <div class="cols">
+          <section>
+            <h3>How it was modeled</h3>
+            <p>
+              Not in Fusion this time. The bin is a Python script using
+              CadQuery. All the sizes are numbers at the top, so changing the
+              desk thickness or the bottle hole just means changing a number.
+            </p>
+          </section>
+          <section>
+            <h3>Files</h3>
+            <ul>
+              <li><a href="https://github.com/RywnSwn/DT-Portfolio/blob/main/work/side-projects/desk-bin/bin.stl">bin.stl</a> and <a href="https://github.com/RywnSwn/DT-Portfolio/blob/main/work/side-projects/desk-bin/bin.step">bin.step</a></li>
+              <li><a href="https://github.com/RywnSwn/DT-Portfolio/blob/main/work/side-projects/desk-bin/clamp.stl">clamp.stl</a>, <a href="https://github.com/RywnSwn/DT-Portfolio/blob/main/work/side-projects/desk-bin/screw.stl">screw.stl</a> and <a href="https://github.com/RywnSwn/DT-Portfolio/blob/main/work/side-projects/desk-bin/pad.stl">pad.stl</a></li>
+              <li><a href="https://github.com/RywnSwn/DT-Portfolio/blob/main/work/side-projects/desk-bin/bin_model.py">bin_model.py</a> (the script)</li>
+            </ul>
+          </section>
+        </div>
+      </article>
+
       <article id="bear-fix" aria-labelledby="bear-fix-title">
         <h2 id="bear-fix-title">Bear Fix <span class="tag done">Done</span></h2>
         <p>
@@ -292,6 +364,7 @@
       <ul class="project-list">
         <li><a href="#chinese-frame">Chinese Class Frame</a> <span class="tag done">Frame done</span></li>
         <li><a href="#trash-holder">Trash Holder</a> <span class="tag doing">Version 2 in progress</span></li>
+        <li><a href="#desk-bin">Desk Bin</a> <span class="tag doing">Modeled</span></li>
         <li><a href="#bear-fix">Bear Fix</a> <span class="tag done">Done</span></li>
       </ul>
     </aside>
