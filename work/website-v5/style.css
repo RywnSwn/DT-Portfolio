@@ -435,6 +435,31 @@ article + article {
   object-fit: cover;
 }
 
+.boxes.even {
+  align-items: stretch;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.boxes.even ol, .boxes.even ul {
+  padding-left: 22px;
+}
+
+.photo-pair {
+  display: grid;
+  grid-template-columns: 220px 220px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+  margin: 14px 0;
+}
+
+.photo-pair > * {
+  min-width: 0;
+}
+
+.photo-pair > section > :first-child {
+  margin-top: 0;
+}
+
 .bin-top {
   display: grid;
   grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
@@ -672,6 +697,14 @@ main.layout {
 
   .bin-top {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .photo-pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .photo-pair > section {
+    grid-column: 1 / -1;
   }
 
   .split figure {

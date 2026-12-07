@@ -2,6 +2,10 @@
 
 One short entry per session. Newest at the top. Only add, never rewrite old entries.
 
+## 2026-12-07 (9)
+- Did: redesigned the Chinese Class Frame section the same way (user asked): frame photo smaller next to What the poster means, How we made it / How it holds together / Materials as 3 boxes in a row, sanding and back photos small side by side next to The back and Success for me. No text changed (word check)
+- Checked: 1440 and 390px, no sideways scroll, all images load
+
 ## 2026-12-07 (8)
 - Did: user said the desk bin section was hard to read with lots of empty space and big images, and Bear Fix looked like part of it. Redesigned it: render next to a parts table, 4 small part renders in one row, before/after and the cross section drawing side by side (click to see bigger), then What changed next to How it was modeled and Files. Thicker line and more space between projects on the page
 - Checked: 1440 and 390px, no sideways scroll, all images load, no JS errors
