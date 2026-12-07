@@ -40,6 +40,7 @@ She has a spot on the wall she designated for us, and it will have a plaque: "Cl
 - Joints: glue and some wood nailed together. It looks like those large structural beams in construction, with a plate connection together on the corners, and 2 in the middle on both sides of the long edge to keep the paper in
 - Holding the poster: tape and the plate for the calligraphy
 - Acrylic: acts as the glass to protect the image. It's fitted in and taped too so it can't get out
+- Back (2026-12-07): Wu Laoshi asked for the back to be covered in acrylic, so now it's done right, filled in with acrylic. The black paper is to cover the back to make it look nice
 
 ## Materials and Resources
 - School wood (type not sure)
@@ -54,7 +55,8 @@ She has a spot on the wall she designated for us, and it will have a plaque: "Cl
 ## Timeline
 - Poster: done in Chinese class
 - Frame cut, glued and sanded: done (buttery smooth)
-- Oiling: tomorrow
+- Back covered in acrylic and black paper: done (2026-12-07)
+- Oiling: was planned for 2026-11-17, done or not TBD
 - Plaque: soon after
 - Give it to Wu Laoshi: soon (date TBD)
 
@@ -69,4 +71,6 @@ She has a spot on the wall she designated for us, and it will have a plaque: "Cl
 
 ## Photos
 - `sources/images/chinese-frame/2026-11-16-frame-finished.jpg`: the framed poster with our signatures
-- `sources/images/chinese-frame/2026-11-16-sanding.jpg`: sanding the frame
+- `sources/images/chinese-frame/2026-11-16-sanding.jpg`: me and Dennis sanding the frame
+- `sources/images/chinese-frame/2026-12-07-frame-done.jpg`: the finished frame, front
+- `sources/images/chinese-frame/2026-12-07-back-covered.jpg`: the back, with the black paper going on

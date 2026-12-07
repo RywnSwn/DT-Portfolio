@@ -51,7 +51,8 @@
         <button type="button" role="tab" id="tab-brief" aria-controls="brief" aria-selected="false" tabindex="-1">2. The Brief</button>
         <button type="button" role="tab" id="tab-hinge" aria-controls="hinge" aria-selected="false" tabindex="-1">3. Hinge</button>
         <button type="button" role="tab" id="tab-cover" aria-controls="cover" aria-selected="false" tabindex="-1">4. Cover</button>
-        <button type="button" role="tab" id="tab-next" aria-controls="next" aria-selected="false" tabindex="-1">5. What's Next</button>
+        <button type="button" role="tab" id="tab-board" aria-controls="board" aria-selected="false" tabindex="-1">5. Board</button>
+        <button type="button" role="tab" id="tab-next" aria-controls="next" aria-selected="false" tabindex="-1">6. What's Next</button>
       </div>
 
       <section id="idea" role="tabpanel" tabindex="0" aria-labelledby="tab-idea">
@@ -245,8 +246,29 @@
         </div>
       </section>
 
-      <section id="next" role="tabpanel" tabindex="0" aria-labelledby="tab-next">
+      <section id="board" role="tabpanel" tabindex="0" aria-labelledby="tab-board">
         <p class="kicker">Chapter 5</p>
+        <h2>Board</h2>
+        <div class="split photo-left">
+          <figure>
+            <img src="images/chess-board/2026-12-07-board-folded.jpg" alt="The 3D printed chess board folded shut on a wooden workbench: one half shows 4 columns of black and white squares on a white top, with black sides, a white base and small black hinges along one edge." width="1500" height="2000">
+            <figcaption>The printed board, folded shut</figcaption>
+          </figure>
+          <div>
+            <h3>Printed board <span class="tag done">Done, it folds</span></h3>
+            <p>
+              The book chess board is done and it folds. It's 3D printed in
+              white and black, and the fold is between columns 4 and 5, so
+              folded shut you see one half of the board.
+            </p>
+            <p>All that's left is modeling the pieces.</p>
+            <p class="note">Final hinge, board size and how it fits the case: TBD.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="next" role="tabpanel" tabindex="0" aria-labelledby="tab-next">
+        <p class="kicker">Chapter 6</p>
         <h2>What's Next</h2>
         <div class="boxes">
           <section class="box">
@@ -275,7 +297,7 @@
 
       <div class="page-turn">
         <button type="button" id="prev-page"><span aria-hidden="true">&larr;</span> Previous</button>
-        <p id="page-count" aria-live="polite">Page 1 of 5</p>
+        <p id="page-count" aria-live="polite">Page 1 of 6</p>
         <button type="button" id="next-page">Next <span aria-hidden="true">&rarr;</span></button>
       </div>
     </div>
@@ -290,8 +312,8 @@
           <tbody>
             <tr><td>1 to 2</td><td>Hinge</td><td><span class="tag doing">Started: Hinge Test 1 done</span></td></tr>
             <tr><td>3 to 4</td><td>Cover</td><td><span class="tag doing">Started: Prototype 1 done</span></td></tr>
-            <tr><td>5</td><td>Storage and board</td><td><span class="tag doing">Work in progress</span></td></tr>
-            <tr><td>6 to 8</td><td>Pieces and assembly</td><td><span class="tag todo">Not started</span></td></tr>
+            <tr><td>5</td><td>Storage and board</td><td><span class="tag done">Board done, it folds</span></td></tr>
+            <tr><td>6 to 8</td><td>Pieces and assembly</td><td><span class="tag doing">Modeling the pieces</span></td></tr>
             <tr><td>9</td><td>Testing</td><td><span class="tag todo">Not started</span></td></tr>
           </tbody>
         </table>
@@ -301,7 +323,7 @@
 
   <footer>
     <span>Made by me with HTML and CSS. Code is on <a href="https://github.com/RywnSwn/DT-Portfolio">GitHub</a>.</span>
-    <span class="date"><time datetime="2026-10-14">14 Oct 2026</time></span>
+    <span class="date"><time datetime="2026-12-07">7 Dec 2026</time></span>
   </footer>
 <script src="script.js"></script>
 </body>

@@ -2,6 +2,13 @@
 
 One short entry per session. Newest at the top. Only add, never rewrite old entries.
 
+## 2026-12-07
+- Did: saved 3 new photos: finished printed chess board folded (`sources/images/chess-board/`), finished Chinese frame front and back with black paper (`sources/images/chinese-frame/`). The sanding photo was the same one already in the repo, not added again
+- Did: Book Chess Board page has a new chapter "5. Board" with the photo, plan tables (home and chess page) now say board done, pieces being modeled. Home "right now" note updated
+- Did: Side Projects frame section: new main photo, "The back" part in the user's words (back filled in with acrylic because Wu Laoshi asked, black paper to make it look nice), tag is "Frame done". Brief updated
+- Checked: 1440 and 390px, no sideways scroll, all images load, no JS errors
+- Next: ask if the frame got oiled. User is sending files for a brand new trash thing
+
 ## 2026-11-16 (4)
 - Did: the cloud stop hook kept saying "unpushed commits" because the session started on a claude/ branch. Switched to `main` and added a rule to do that every session
 
