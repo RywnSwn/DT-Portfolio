@@ -2,6 +2,10 @@
 
 One short entry per session. Newest at the top. Only add, never rewrite old entries.
 
+## 2026-12-07 (3)
+- Did: user sent a proper cross section drawing with sizes, it replaced the old matplotlib cross sections on the site (old file still in `sources/images/desk-bin/`)
+- Did: user said the before/after picture was glitched. Installed CadQuery, ran `bin_model.py` with 3 mm and 2 mm walls (2 mm matches `bin.stl` exactly), rendered both in three.js, whole and cut open with the wall in orange. Replaced `bin-before-after.png`
+
 ## 2026-12-07 (2)
 - Did: user sent the desk bin zip (bin, clamp, screw, pad STLs, bin STEP, bin_model.py CadQuery script, before/after and cross section pictures). Saved files to `work/side-projects/desk-bin/`, pictures to `sources/images/desk-bin/`
 - Did: made renders of each STL with three.js (the matplotlib ones had see through faces), wrote `work/side-projects/desk-bin.md` from the file sizes and the script, added a Desk Bin section to the Side Projects page

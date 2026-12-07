@@ -44,4 +44,4 @@ The brand new trash thing for my desk. Like the trash holder (`trash-holder.md`)
 - Does it replace the trash holder or is it a separate thing?
 - What goes in the bottle hole (water bottle)?
 
-Renders of the STL files were made for this page. The before/after and cross section pictures came with the files.
+Renders of the STL files were made for this page. The before/after picture was re-rendered from `bin_model.py` (run with 3 mm and 2 mm walls, the 2 mm one matches `bin.stl`), cut open through the trash side, because the original picture had see through faces. The cross section pictures came with the files.
