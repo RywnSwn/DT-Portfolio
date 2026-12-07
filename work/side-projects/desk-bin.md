@@ -30,8 +30,8 @@ The brand new trash thing for my desk. Like the trash holder (`trash-holder.md`)
 - The cross sections compare the original and the new bin: through the bottle block, a side cut of the bottle block, and a side cut of the trash section
 
 ## How it was modeled
-- Not in Fusion this time: the bin is a Python script using CadQuery (`desk-bin/bin_model.py`). All the sizes are numbers at the top, so changing the desk thickness, wall or bottle hole size just means changing a number and running it again
-- Who wrote the script and how: TBD (credit it if it isn't mine)
+- User (2026-12-07): this time it was modeled in Blender, so that's why the screenshots are different (on the site in those words)
+- The zip also had `desk-bin/bin_model.py`, a CadQuery script that builds the bin (the 2 mm version matches `bin.stl`). Who wrote it: TBD
 
 ## Files
 - `desk-bin/bin.stl`, `desk-bin/bin.step`, `desk-bin/bin_model.py`
