@@ -252,27 +252,32 @@
           a full redesign. It still clamps onto the edge of the desk, but now
           it is one bin with a trash section and a round hole for a bottle.
         </p>
-        <div class="cols">
+        <div class="bin-top">
           <figure>
             <img src="images/desk-bin/bin-render.jpg" alt="3D render of the desk bin: a long rounded box with a big open trash section on one side and a round bottle hole on the other, with two rails running along the back." width="1200" height="900" loading="lazy">
-            <figcaption>The bin. Trash section on the left, bottle hole on the right.</figcaption>
+            <figcaption>Trash section on the left, bottle hole on the right</figcaption>
           </figure>
-          <section>
-            <h3>The parts</h3>
-            <ul>
-              <li>Bin: about 230 mm wide, 110 mm tall and 90 mm deep</li>
-              <li>Bottle hole: 78 mm across and 60 mm deep</li>
-              <li>A hooked lip and a rib run along the back</li>
-              <li>Clamp: a C shape that goes over the desk edge, with a threaded hole in the bottom arm</li>
-              <li>Screw with a bumpy head so it is easy to twist by hand, and a round pad on the tip</li>
-              <li>Made for a 1 inch (25.4 mm) thick desk</li>
-            </ul>
-          </section>
+          <div class="table-wrap">
+            <table class="parts">
+              <caption>The parts</caption>
+              <thead>
+                <tr><th scope="col">Part</th><th scope="col">What it is</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Bin</th><td>About 230 mm wide, 110 mm tall and 90 mm deep. Made for a 1 inch (25.4 mm) desk</td></tr>
+                <tr><th scope="row">Bottle hole</th><td>78 mm across and 60 mm deep</td></tr>
+                <tr><th scope="row">Lip and rib</th><td>A hooked lip and a rib run along the back</td></tr>
+                <tr><th scope="row">Clamp</th><td>C shape that goes over the desk edge, threaded hole in the bottom arm</td></tr>
+                <tr><th scope="row">Screw</th><td>Bumpy head so it is easy to twist by hand</td></tr>
+                <tr><th scope="row">Pad</th><td>Round, goes on the tip of the screw</td></tr>
+              </tbody>
+            </table>
+          </div>
         </div>
-        <div class="gallery">
+        <div class="gallery small">
           <figure>
             <img src="images/desk-bin/bin-back-render.jpg" alt="3D render of the back of the desk bin, showing the hooked lip along the top edge and a second rib lower down." width="1200" height="900" loading="lazy">
-            <figcaption>The back, with the lip and rib</figcaption>
+            <figcaption>The back</figcaption>
           </figure>
           <figure>
             <img src="images/desk-bin/clamp-render.jpg" alt="3D render of the clamp: a C shape with a flat top arm, a bottom arm with a threaded hole, and a hook on the back." width="1200" height="900" loading="lazy">
@@ -284,14 +289,20 @@
           </figure>
           <figure>
             <img src="images/desk-bin/pad-render.jpg" alt="3D render of the pad: a flat round disc with a hole in the middle." width="1200" height="900" loading="lazy">
-            <figcaption>The pad for the tip of the screw</figcaption>
+            <figcaption>The pad</figcaption>
           </figure>
         </div>
         <div class="cols">
           <figure>
-            <img src="images/desk-bin/bin-before-after.png" alt="Before and after renders of the desk bin, 3 mm walls on the left and 2 mm walls on the right. The whole bins look almost the same. Below, each bin is cut open through the trash side with the cut wall shown in orange, and the 2 mm wall is clearly thinner." width="1600" height="1370" loading="lazy">
-            <figcaption>Before and after: it was too expensive, so I made the walls thinner</figcaption>
+            <a href="images/desk-bin/bin-before-after.png"><img src="images/desk-bin/bin-before-after.png" alt="Before and after renders of the desk bin, 3 mm walls on the left and 2 mm walls on the right. The whole bins look almost the same. Below, each bin is cut open through the trash side with the cut wall shown in orange, and the 2 mm wall is clearly thinner." width="1600" height="1370" loading="lazy"></a>
+            <figcaption>Before and after: it was too expensive, so I made the walls thinner. Click to see it bigger.</figcaption>
           </figure>
+          <figure>
+            <a href="images/desk-bin/bin-cross-sections-drawing.png"><img src="images/desk-bin/bin-cross-sections-drawing.png" alt="Technical drawing of the desk bin. Top view: 230 mm wide and 90 mm deep, with the round bottle hole on the left and the rounded trash section on the right, and two cut lines A and B. Section A-A through the bottle hole: 110 mm tall, hole 78 mm across and 60 mm deep, solid block underneath, hanging lip at the top of the back and a rib lower down. Section B-B through the trash side: 2 mm walls and a 2 mm floor." width="1148" height="1052" loading="lazy"></a>
+            <figcaption>Cross sections with all the sizes in mm. Click to see it bigger.</figcaption>
+          </figure>
+        </div>
+        <div class="cols">
           <section>
             <h3>What changed</h3>
             <ul>
@@ -300,20 +311,12 @@
               <li>The block under the bottle hole is solid, so it prints as infill</li>
             </ul>
           </section>
-        </div>
-        <figure>
-          <img src="images/desk-bin/bin-cross-sections-drawing.png" alt="Technical drawing of the desk bin. Top view: 230 mm wide and 90 mm deep, with the round bottle hole on the left and the rounded trash section on the right, and two cut lines A and B. Section A-A through the bottle hole: 110 mm tall, hole 78 mm across and 60 mm deep, solid block underneath, hanging lip at the top of the back and a rib lower down. Section B-B through the trash side: 2 mm walls and a 2 mm floor." width="1148" height="1052" loading="lazy">
-          <figcaption>Cross sections with all the sizes in mm</figcaption>
-        </figure>
-        <div class="cols">
           <section>
             <h3>How it was modeled</h3>
             <p>
               This time it was modeled in Blender, so that's why the
               screenshots look different from my Fusion ones.
             </p>
-          </section>
-          <section>
             <h3>Files</h3>
             <ul>
               <li><a href="https://github.com/RywnSwn/DT-Portfolio/blob/main/work/side-projects/desk-bin/bin.stl">bin.stl</a> and <a href="https://github.com/RywnSwn/DT-Portfolio/blob/main/work/side-projects/desk-bin/bin.step">bin.step</a></li>

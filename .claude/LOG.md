@@ -2,6 +2,10 @@
 
 One short entry per session. Newest at the top. Only add, never rewrite old entries.
 
+## 2026-12-07 (8)
+- Did: user said the desk bin section was hard to read with lots of empty space and big images, and Bear Fix looked like part of it. Redesigned it: render next to a parts table, 4 small part renders in one row, before/after and the cross section drawing side by side (click to see bigger), then What changed next to How it was modeled and Files. Thicker line and more space between projects on the page
+- Checked: 1440 and 390px, no sideways scroll, all images load, no JS errors
+
 ## 2026-12-07 (7)
 - Decided (user): the desk bin is Trash Holder Version 3, a full redesign, so it uses the trash holder brief and needs no new design brief. Retitled the site section "Trash Holder Version 3: Desk Bin", trash holder tag now "Redesigned as version 3", v2 marked dropped in IDEAS, notes linked
 

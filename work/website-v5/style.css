@@ -386,8 +386,9 @@ main .others {
 }
 
 article + article {
-  border-top: 2px solid var(--line);
-  margin-top: 32px;
+  border-top: 6px solid var(--line);
+  margin-top: 56px;
+  padding-top: 4px;
 }
 
 .kicker {
@@ -432,6 +433,46 @@ article + article {
 .gallery img {
   aspect-ratio: 4 / 3;
   object-fit: cover;
+}
+
+.bin-top {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 24px;
+  align-items: start;
+  margin: 14px 0;
+}
+
+.bin-top .table-wrap {
+  margin: 0;
+}
+
+.parts caption {
+  text-align: left;
+  font-family: var(--head);
+  font-weight: bold;
+  font-size: 1.1rem;
+  padding-bottom: 8px;
+}
+
+.parts th[scope="row"] {
+  white-space: nowrap;
+}
+
+.parts td:first-child {
+  white-space: normal;
+}
+
+.gallery.small {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.cols > figure {
+  margin: 14px 0;
+}
+
+figure a {
+  display: block;
 }
 
 figure.single {
@@ -629,6 +670,10 @@ main.layout {
     grid-template-columns: minmax(0, 1fr);
   }
 
+  .bin-top {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .split figure {
     max-width: 320px;
   }
@@ -670,7 +715,7 @@ main.layout {
     grid-template-columns: 1fr;
   }
 
-  .gallery, .cols .gallery {
+  .gallery, .cols .gallery, .gallery.small {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
   }
