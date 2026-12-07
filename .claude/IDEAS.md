@@ -32,7 +32,7 @@ Tags: [open] not tried, [trying] in progress, [kept] now part of the project, [d
 
 ## Archive
 - [dropped] Book with opening covers and the board inside: too advanced (cover hinges plus board hinges plus stopping over-folding) (2026-09-25)
-- [trying] Desk bin: bin with a trash section and a bottle hole that hangs on a desk clamp, modeled in CadQuery (`work/side-projects/desk-bin.md`) (2026-12-07)
+- [trying] Desk bin: bin with a trash section and a bottle hole that hangs on a desk clamp, modeled in Blender (`work/side-projects/desk-bin.md`) (2026-12-07)
 - [dropped] Trash holder v1, one clamp with a ring for a bag: replaced by v2 halfway through
 - [dropped] Name tag Chinese-style pattern: files got messed up and split up
 - [dropped] Separate per-workstream memory system: too much overhead (2026-09-29)
