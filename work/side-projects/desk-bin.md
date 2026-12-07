@@ -31,10 +31,9 @@ The brand new trash thing for my desk. Like the trash holder (`trash-holder.md`)
 
 ## How it was modeled
 - User (2026-12-07): this time it was modeled in Blender, so that's why the screenshots are different (on the site in those words)
-- The zip also had `desk-bin/bin_model.py`, a CadQuery script that builds the bin (the 2 mm version matches `bin.stl`). Who wrote it: TBD
 
 ## Files
-- `desk-bin/bin.stl`, `desk-bin/bin.step`, `desk-bin/bin_model.py`
+- `desk-bin/bin.stl`, `desk-bin/bin.step`
 - `desk-bin/clamp.stl`, `desk-bin/screw.stl`, `desk-bin/pad.stl`
 - Note: `bin.stl` is saved standing on its end, so a slicer shows it 230 mm tall. Check that is the print direction I want
 
@@ -44,4 +43,4 @@ The brand new trash thing for my desk. Like the trash holder (`trash-holder.md`)
 - Does it replace the trash holder or is it a separate thing?
 - What goes in the bottle hole (water bottle)?
 
-Renders of the STL files were made for this page. The before/after picture was re-rendered from `bin_model.py` (run with 3 mm and 2 mm walls, the 2 mm one matches `bin.stl`), cut open through the trash side, because the original picture had see through faces. The cross section pictures came with the files.
+Renders of the STL files were made for this page. The before/after picture was re-rendered (3 mm and 2 mm walls), cut open through the trash side, because the original picture had see through faces. The cross section pictures came with the files.

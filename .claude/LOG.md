@@ -2,6 +2,9 @@
 
 One short entry per session. Newest at the top. Only add, never rewrite old entries.
 
+## 2026-12-07 (6)
+- Did: user said delete the Python script. Removed `work/side-projects/desk-bin/bin_model.py`, its link on the Side Projects page and the mentions in `desk-bin.md` and STATE
+
 ## 2026-12-07 (5)
 - Did: user said delete the CadQuery text at the bottom of the Desk Bin section and say it was modeled in Blender this time, which is why the screenshots look different. Done in their words. No desk bin design brief yet, offered to make one
 
