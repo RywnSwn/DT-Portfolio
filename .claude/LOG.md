@@ -2,6 +2,10 @@
 
 One short entry per session. Newest at the top. Only add, never rewrite old entries.
 
+## 2026-12-07 (10)
+- Did: user said the whole Side Projects page looked scattered (Bear Fix fine). Every project now follows the desk bin pattern: main picture next to key info, a row of small pictures, lined up text. Frame: photo next to poster meaning + success, 3 small photos (added the older 2026-11-16 frame photo back), 3 boxes, back/next steps next to the restart note. Trash holder: problem and why a clamp side by side, Version 1/2/3 as 3 boxes with a picture each (added tags Dropped/Replaced/Modeled and a short v3 line linking to the desk bin), Making version 2 with 3 small photos. Sidebar now sticks while scrolling, with a thumbnail per project and Back to top. Bear Fix untouched
+- Checked: 1440 and 390px on all 5 pages, no sideways scroll, all images load
+
 ## 2026-12-07 (9)
 - Did: redesigned the Chinese Class Frame section the same way (user asked): frame photo smaller next to What the poster means, How we made it / How it holds together / Materials as 3 boxes in a row, sanding and back photos small side by side next to The back and Success for me. No text changed (word check)
 - Checked: 1440 and 390px, no sideways scroll, all images load

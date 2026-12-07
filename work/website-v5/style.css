@@ -460,7 +460,7 @@ article + article {
   margin-top: 0;
 }
 
-.bin-top {
+.bin-top, .top-row {
   display: grid;
   grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
   gap: 24px;
@@ -490,6 +490,72 @@ article + article {
 
 .gallery.small {
   grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.gallery.small.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.top-row {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+}
+
+.top-row.portrait {
+  grid-template-columns: 300px minmax(0, 1fr);
+}
+
+.top-row > div > section > :first-child {
+  margin-top: 0;
+}
+
+.versions img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  margin-bottom: 10px;
+}
+
+.versions h3 .tag {
+  margin: 0 0 0 4px;
+  font-size: 0.8rem;
+}
+
+.side.sticky {
+  position: sticky;
+  top: 16px;
+  align-self: start;
+}
+
+.project-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.project-list li {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.project-list img {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border: 1px solid var(--line);
+}
+
+.project-list .tag {
+  margin: 2px 0 0;
+  font-size: 0.8rem;
+}
+
+.back-top {
+  font-size: 0.9rem;
 }
 
 .cols > figure {
@@ -664,10 +730,6 @@ main.layout {
   padding-left: 0;
 }
 
-.project-list li {
-  margin-bottom: 8px;
-}
-
 .side figure {
   margin: 14px 0;
 }
@@ -695,8 +757,16 @@ main.layout {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .bin-top {
+  .bin-top, .top-row, .top-row.portrait {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .top-row figure {
+    max-width: 360px;
+  }
+
+  .side.sticky {
+    position: static;
   }
 
   .photo-pair {
@@ -748,7 +818,7 @@ main.layout {
     grid-template-columns: 1fr;
   }
 
-  .gallery, .cols .gallery, .gallery.small {
+  .gallery, .cols .gallery, .gallery.small, .gallery.small.three {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
   }
