@@ -24,7 +24,7 @@ Tags: [open] not tried, [trying] in progress, [kept] now part of the project, [d
 - [kept] Add Bear Fix to the Side Projects page, with before/after screenshots (done 2026-10-14)
 
 ## Side projects
-- [trying] Trash holder v2: two desk clamps with a tub in the middle, modular for different tables (`work/side-projects/trash-holder.md`)
+- [dropped] Trash holder v2: two desk clamps with a tub in the middle, modular for different tables. Replaced by the v3 full redesign (Desk Bin) (`work/side-projects/trash-holder.md`)
 - [kept] Bear Fix: fixed a classmate's toy model in Blender, 86,730 down to 3,356 triangles (`work/side-projects/bear-fix.md`)
 - [kept] Chinese class frame for Wu Laoshi: wood frame, acrylic front, plates on corners. Frame done 2026-12-07, back filled in with acrylic (her ask) and covered in black paper (`sources/chinese-frame-brief.md`) (2026-11-16)
 - [open] "Class of 2030" plaque for the wall spot, made in DT (2026-11-16)
@@ -32,7 +32,7 @@ Tags: [open] not tried, [trying] in progress, [kept] now part of the project, [d
 
 ## Archive
 - [dropped] Book with opening covers and the board inside: too advanced (cover hinges plus board hinges plus stopping over-folding) (2026-09-25)
-- [trying] Desk bin: bin with a trash section and a bottle hole that hangs on a desk clamp, modeled in Blender (`work/side-projects/desk-bin.md`) (2026-12-07)
+- [trying] Trash holder v3, Desk bin (full redesign of v2): bin with a trash section and a bottle hole that hangs on a desk clamp, modeled in Blender (`work/side-projects/desk-bin.md`) (2026-12-07)
 - [dropped] Trash holder v1, one clamp with a ring for a bag: replaced by v2 halfway through
 - [dropped] Name tag Chinese-style pattern: files got messed up and split up
 - [dropped] Separate per-workstream memory system: too much overhead (2026-09-29)

@@ -1,9 +1,9 @@
-# Side Project: Desk Bin
+# Side Project: Trash Holder Version 3, Desk Bin
 
 **Date added:** 2026-12-07
 **Status:** Modeled. Printing and testing TBD.
 
-The brand new trash thing for my desk. Like the trash holder (`trash-holder.md`), it clamps onto the desk edge.
+Version 3 of the trash holder (`trash-holder.md`), a full redesign. It uses the trash holder's problem and brief, so no separate design brief. Still clamps onto the desk edge.
 
 ![Desk bin, front](../../sources/images/desk-bin/bin-render.jpg)
 ![Desk bin, back with the rails](../../sources/images/desk-bin/bin-back-render.jpg)
@@ -40,7 +40,6 @@ The brand new trash thing for my desk. Like the trash holder (`trash-holder.md`)
 ## Open questions
 - How many clamps does it use?
 - Printed yet? Filament colour?
-- Does it replace the trash holder or is it a separate thing?
 - What goes in the bottle hole (water bottle)?
 
 Renders of the STL files were made for this page. The before/after picture was re-rendered (3 mm and 2 mm walls), cut open through the trash side, because the original picture had see through faces. The cross section pictures came with the files.

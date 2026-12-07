@@ -1,8 +1,8 @@
 # Side Project: Trash Holder
 
 **Date added:** 2026-09-25
-**Last updated:** 2026-10-14
-**Status:** Version 2 in progress. One part printed, tub modeled, not assembled or tested yet.
+**Last updated:** 2026-12-07
+**Status:** Redesigned. Version 3 (Desk Bin) is a full redesign, see `desk-bin.md`. Version 2 got one part printed, the tub modeled, never assembled or tested.
 
 ![Trash holder, part 1](../../sources/images/trash-holder/part-1.jpg)
 ![Trash holder, part 2](../../sources/images/trash-holder/part-2.jpg)
@@ -34,7 +34,11 @@ This grew out of the "tissue holder under table" idea in `sources/brainstorm-202
 - Why the change: it is modular. The clamps can adjust to different tables without redesigning the whole thing
 - The tub replaces the trash bag
 
-## Making
+## Version 3: Desk Bin (full redesign, 2026-12-07)
+- The next iteration, a full redesign. Write up and files in `desk-bin.md`
+- This brief (the problem, why a clamp) still applies, so it has no separate design brief
+
+## Making (Version 2)
 ![The 2 clamp screws](../../sources/images/trash-holder/screws-fusion.jpg)
 
 ![Trash holder cover](../../sources/images/trash-holder/cover-fusion.jpg)
