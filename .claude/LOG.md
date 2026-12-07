@@ -2,6 +2,9 @@
 
 One short entry per session. Newest at the top. Only add, never rewrite old entries.
 
+## 2026-12-07 (4)
+- Did: user explained the before/after: it was too expensive while designing, so they made it thinner (3 mm to 2 mm walls). Added in their words to the site and `desk-bin.md`
+
 ## 2026-12-07 (3)
 - Did: user sent a proper cross section drawing with sizes, it replaced the old matplotlib cross sections on the site (old file still in `sources/images/desk-bin/`)
 - Did: user said the before/after picture was glitched. Installed CadQuery, ran `bin_model.py` with 3 mm and 2 mm walls (2 mm matches `bin.stl` exactly), rendered both in three.js, whole and cut open with the wall in orange. Replaced `bin-before-after.png`

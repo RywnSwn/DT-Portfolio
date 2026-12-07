@@ -25,7 +25,7 @@ The brand new trash thing for my desk. Like the trash holder (`trash-holder.md`)
 ![Before and after: 3 mm walls vs 2 mm walls](../../sources/images/desk-bin/bin-before-after.png)
 ![Cross sections, original vs new](../../sources/images/desk-bin/bin-cross-sections.png)
 
-- Walls went from 3 mm to 2 mm
+- When I was designing it, it was too expensive to print, so I made it thinner: walls went from 3 mm to 2 mm (user, 2026-12-07)
 - Trash side floor is 2 mm. The block under the bottle hole is solid (prints as infill)
 - The cross sections compare the original and the new bin: through the bottle block, a side cut of the bottle block, and a side cut of the trash section
 
