@@ -21,10 +21,12 @@ The brand new trash thing for my desk. Like the trash holder (`trash-holder.md`)
 ![Pad](../../sources/images/desk-bin/pad-render.jpg)
 
 ## Iteration
+![Cross sections drawing with sizes](../../sources/images/desk-bin/bin-cross-sections-drawing.png)
 ![Before and after: 3 mm walls vs 2 mm walls](../../sources/images/desk-bin/bin-before-after.png)
 ![Cross sections, original vs new](../../sources/images/desk-bin/bin-cross-sections.png)
 
 - Walls went from 3 mm to 2 mm
+- Trash side floor is 2 mm. The block under the bottle hole is solid (prints as infill)
 - The cross sections compare the original and the new bin: through the bottle block, a side cut of the bottle block, and a side cut of the trash section
 
 ## How it was modeled
