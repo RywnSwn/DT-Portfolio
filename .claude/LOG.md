@@ -2,6 +2,9 @@
 
 One short entry per session. Newest at the top. Only add, never rewrite old entries.
 
+## 2026-12-08 (4)
+- Fixed: the X on the version 2 cover screenshot is a render bug, not ridges (user). Caption, alt text and `trash-holder.md` updated
+
 ## 2026-12-08 (3)
 - Did: user found the chapter tabs hard to navigate. `desk-bin.html` is now one scrolling page: 6 parts with headings and a thick line between them, sidebar sticks with an "On this page" jump list, the versions table and Back to top. Removed the tabs, page turn buttons and script from that page. Old design pictures shorter (16:9)
 - Next: ask if the Book Chess Board page should lose its tabs too
