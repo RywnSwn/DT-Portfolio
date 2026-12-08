@@ -42,23 +42,14 @@
         My Q2 project. A bin that clamps onto the edge of my desk, with a
         trash section for used tissues and a holder for my water bottle. It
         started as my trash holder side project. The old design wasn't good,
-        so I did a full custom redesign. Pick a chapter tab to read it.
+        so I did a full custom redesign. Use the list on the side to jump to a part.
       </p>
     </div>
 
-    <div class="chapter-book">
-      <div class="tabs" role="tablist" aria-label="Project chapters">
-        <button type="button" role="tab" id="tab-problem" aria-controls="problem" aria-selected="true">1. The Problem</button>
-        <button type="button" role="tab" id="tab-brief" aria-controls="brief" aria-selected="false" tabindex="-1">2. The Brief</button>
-        <button type="button" role="tab" id="tab-old" aria-controls="old" aria-selected="false" tabindex="-1">3. Old Designs</button>
-        <button type="button" role="tab" id="tab-redesign" aria-controls="redesign" aria-selected="false" tabindex="-1">4. Redesign</button>
-        <button type="button" role="tab" id="tab-iteration" aria-controls="iteration" aria-selected="false" tabindex="-1">5. Iteration</button>
-        <button type="button" role="tab" id="tab-next" aria-controls="next" aria-selected="false" tabindex="-1">6. What's Next</button>
-      </div>
+    <div class="parts-page">
 
-      <section id="problem" role="tabpanel" tabindex="0" aria-labelledby="tab-problem">
-        <p class="kicker">Chapter 1</p>
-        <h2>The Problem</h2>
+      <section id="problem" class="part" aria-labelledby="problem-title">
+        <h2 id="problem-title">The Problem</h2>
         <div class="cols">
           <section>
             <h3>Used tissues everywhere</h3>
@@ -84,9 +75,8 @@
         </div>
       </section>
 
-      <section id="brief" role="tabpanel" tabindex="0" aria-labelledby="tab-brief">
-        <p class="kicker">Chapter 2</p>
-        <h2>The Brief</h2>
+      <section id="brief" class="part" aria-labelledby="brief-title">
+        <h2 id="brief-title">The Brief</h2>
         <div class="boxes even brief">
           <section class="box">
             <h3>Why I made it</h3>
@@ -139,9 +129,8 @@
         <p>Full brief: <a href="https://github.com/RywnSwn/DT-Portfolio/blob/main/sources/desk-bin-brief.md">Desk Bin Design Brief</a></p>
       </section>
 
-      <section id="old" role="tabpanel" tabindex="0" aria-labelledby="tab-old">
-        <p class="kicker">Chapter 3</p>
-        <h2>Old Designs</h2>
+      <section id="old" class="part" aria-labelledby="old-title">
+        <h2 id="old-title">Old Designs</h2>
         <div class="boxes even versions">
           <section class="box">
             <img src="images/trash-holder/v1-fusion.jpg" loading="lazy" alt="Trash holder version 1 in Fusion 360: a double ring joined by small supports, on a flat arm that ends in a C-shaped desk clamp with a screw hole." width="1740" height="1146">
@@ -196,9 +185,8 @@
         </aside>
       </section>
 
-      <section id="redesign" role="tabpanel" tabindex="0" aria-labelledby="tab-redesign">
-        <p class="kicker">Chapter 4</p>
-        <h2>Redesign: Desk Bin</h2>
+      <section id="redesign" class="part" aria-labelledby="redesign-title">
+        <h2 id="redesign-title">Redesign: Desk Bin</h2>
         <div class="cols">
           <section>
             <h3>Why I redesigned it</h3>
@@ -260,9 +248,8 @@
         </div>
       </section>
 
-      <section id="iteration" role="tabpanel" tabindex="0" aria-labelledby="tab-iteration">
-        <p class="kicker">Chapter 5</p>
-        <h2>Iteration</h2>
+      <section id="iteration" class="part" aria-labelledby="iteration-title">
+        <h2 id="iteration-title">Iteration</h2>
         <div class="cols">
           <figure>
             <a href="images/desk-bin/bin-before-after.png"><img src="images/desk-bin/bin-before-after.png" alt="Before and after renders of the desk bin, 3 mm walls on the left and 2 mm walls on the right. The whole bins look almost the same. Below, each bin is cut open through the trash side with the cut wall shown in orange, and the 2 mm wall is clearly thinner." width="1600" height="1370" loading="lazy"></a>
@@ -281,9 +268,8 @@
             </ul>
       </section>
 
-      <section id="next" role="tabpanel" tabindex="0" aria-labelledby="tab-next">
-        <p class="kicker">Chapter 6</p>
-        <h2>What's Next</h2>
+      <section id="next" class="part" aria-labelledby="next-title">
+        <h2 id="next-title">What's Next</h2>
         <div class="boxes even">
           <section class="box">
             <h3>Next steps</h3>
@@ -311,14 +297,18 @@
         </div>
       </section>
 
-      <div class="page-turn">
-        <button type="button" id="prev-page"><span aria-hidden="true">&larr;</span> Previous</button>
-        <p id="page-count" aria-live="polite">Page 1 of 6</p>
-        <button type="button" id="next-page">Next <span aria-hidden="true">&rarr;</span></button>
-      </div>
     </div>
 
-    <aside class="side" aria-labelledby="versions-title">
+    <aside class="side sticky" aria-labelledby="toc-title">
+      <h2 id="toc-title">On this page</h2>
+      <ol class="toc">
+        <li><a href="#problem">The Problem</a></li>
+        <li><a href="#brief">The Brief</a></li>
+        <li><a href="#old">Old Designs</a></li>
+        <li><a href="#redesign">Redesign: Desk Bin</a></li>
+        <li><a href="#iteration">Iteration</a></li>
+        <li><a href="#next">What's Next</a></li>
+      </ol>
       <h2 id="versions-title">The versions</h2>
       <div class="table-wrap">
         <table>
@@ -332,10 +322,7 @@
           </tbody>
         </table>
       </div>
-      <figure>
-        <img src="images/desk-bin/bin-render.jpg" alt="3D render of the desk bin, version 3." width="1200" height="900">
-        <figcaption>Version 3, the Desk Bin</figcaption>
-      </figure>
+      <p class="back-top"><a href="#main">Back to top</a></p>
     </aside>
   </main>
 
@@ -343,6 +330,5 @@
     <span>Made by me with HTML and CSS. Code is on <a href="https://github.com/RywnSwn/DT-Portfolio">GitHub</a>.</span>
     <span class="date"><time datetime="2026-12-08">8 Dec 2026</time></span>
   </footer>
-<script src="script.js"></script>
 </body>
 </html>

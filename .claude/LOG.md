@@ -2,6 +2,10 @@
 
 One short entry per session. Newest at the top. Only add, never rewrite old entries.
 
+## 2026-12-08 (3)
+- Did: user found the chapter tabs hard to navigate. `desk-bin.html` is now one scrolling page: 6 parts with headings and a thick line between them, sidebar sticks with an "On this page" jump list, the versions table and Back to top. Removed the tabs, page turn buttons and script from that page. Old design pictures shorter (16:9)
+- Next: ask if the Book Chess Board page should lose its tabs too
+
 ## 2026-12-08 (2)
 - Did: user asked if the desk bin has a design brief. It didn't, so wrote `sources/desk-bin-brief.md` (same headings as the chess brief) from what the user has said, TBD for unknowns, success criteria taken from their reasons. Added chapter "2. The Brief" to `desk-bin.html` (6 boxes, 3 per row), the page now has 6 chapters
 

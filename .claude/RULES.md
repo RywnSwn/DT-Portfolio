@@ -22,6 +22,7 @@ How I want the work done in this repo. One dated line per rule. Newest wins. If 
 - 2026-10-14 (user-stated): Website is full width. No centered floating page box in the middle, it looks too generic.
 - 2026-10-14 (user-stated): Website look (v5): hand coded student style, simple but neat, not generic looking (no logo boxes, no centered box, no fancy effects) and not chess themed site wide, chess is only the current project. Plain HTML, CSS, JS, no comments. Proper SEO (meta description, canonical, Open Graph, sitemap), semantic HTML, alt text and accessibility.
 - 2026-10-14: Only the first name (Ryan) goes on the website, never the full name.
+- 2026-12-08 (user-stated): No chapter tabs ("the pages thing") on the Desk Bin page, hard to navigate. One scrolling page with an "On this page" list in the sidebar instead
 
 ## About me
 - Student at ISY (International School Yangon), Myanmar, 9th grade
