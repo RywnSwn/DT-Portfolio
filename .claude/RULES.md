@@ -26,5 +26,6 @@ How I want the work done in this repo. One dated line per rule. Newest wins. If 
 ## About me
 - Student at ISY (International School Yangon), Myanmar, 9th grade
 - DT class, final project is the Book Chess Board. Teacher: Mr Yetihad
+- Q2 project: the Desk Bin (trash holder full redesign, with a water bottle holder) (user, 2026-12-08)
 - Tools: Fusion 360, 3D printing, laser cutter, school workshop. Came to Fusion from Blender
 - I like random side projects and making lots of kinds of files

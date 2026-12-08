@@ -2,6 +2,11 @@
 
 One short entry per session. Newest at the top. Only add, never rewrite old entries.
 
+## 2026-12-08
+- Decided (user): the trash holder / desk bin is now my Q2 project, a main design like the chess board. Old design wasn't good, the redesign adds a water bottle holder on the desk edge so the bottle doesn't bother writing
+- Did: new page `desk-bin.html` with chapter tabs (The Problem, Old Designs, Redesign, Iteration, What's Next) and a versions table in the sidebar. Moved the trash holder and desk bin sections there from Side Projects. Added "Desk Bin" to the nav on every page, sitemap entry. Home now has "My main projects" with Q2 Desk Bin and Book Chess Board. Old version 2 next steps list dropped (out of date), new next steps: print, fit with the water bottle, use, fix
+- Checked: all 5 chapters switch, 1440 and 390px on every page, no sideways scroll, all images load, no JS errors
+
 ## 2026-12-07 (10)
 - Did: user said the whole Side Projects page looked scattered (Bear Fix fine). Every project now follows the desk bin pattern: main picture next to key info, a row of small pictures, lined up text. Frame: photo next to poster meaning + success, 3 small photos (added the older 2026-11-16 frame photo back), 3 boxes, back/next steps next to the restart note. Trash holder: problem and why a clamp side by side, Version 1/2/3 as 3 boxes with a picture each (added tags Dropped/Replaced/Modeled and a short v3 line linking to the desk bin), Making version 2 with 3 small photos. Sidebar now sticks while scrolling, with a thumbnail per project and Back to top. Bear Fix untouched
 - Checked: 1440 and 390px on all 5 pages, no sideways scroll, all images load

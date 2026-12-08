@@ -35,7 +35,7 @@ This grew out of the "tissue holder under table" idea in `sources/brainstorm-202
 - The tub replaces the trash bag
 
 ## Version 3: Desk Bin (full redesign, 2026-12-07)
-- The next iteration, a full redesign. Write up and files in `desk-bin.md`
+- The next iteration, a full redesign, and now my Q2 project (2026-12-08). Write up and files in `desk-bin.md`, website page `desk-bin.html`
 - This brief (the problem, why a clamp) still applies, so it has no separate design brief
 
 ## Making (Version 2)

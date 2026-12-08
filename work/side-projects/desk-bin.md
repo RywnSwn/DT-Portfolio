@@ -1,12 +1,16 @@
 # Side Project: Trash Holder Version 3, Desk Bin
 
 **Date added:** 2026-12-07
-**Status:** Modeled. Printing and testing TBD.
+**Status:** Modeled. Printing and testing TBD. This is my Q2 project (2026-12-08), with its own website page `desk-bin.html`.
 
 Version 3 of the trash holder (`trash-holder.md`), a full redesign. It uses the trash holder's problem and brief, so no separate design brief. Still clamps onto the desk edge.
 
 ![Desk bin, front](../../sources/images/desk-bin/bin-render.jpg)
 ![Desk bin, back with the rails](../../sources/images/desk-bin/bin-back-render.jpg)
+
+## Why the redesign (user, 2026-12-08)
+- The old design wasn't good, so I made a custom redesign that's much better
+- Water bottle holder: I have a water bottle on my desk all the time, so now it's on the edge so it doesn't bother me when I write. The old one didn't have it
 
 ## Parts (from the files)
 - **Bin:** about 230 mm wide, 110 mm tall, 90 mm deep (104 mm with the rails). Two sections: a trash section and a round bottle hole (78 mm across, 60 mm deep). Sides taper a little (3 degree draft) and the corners are rounded

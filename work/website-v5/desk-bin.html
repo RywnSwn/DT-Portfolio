@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Desk Bin | Ryan's DT Portfolio</title>
+<meta name="description" content="My Q2 DT project: a desk bin that clamps onto the edge of my desk, with a trash section for used tissues and a holder for my water bottle. From the old trash holder designs to the full redesign.">
+<link rel="canonical" href="https://rywnswn.github.io/DT-Portfolio/desk-bin.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ryan's DT Portfolio">
+<meta property="og:title" content="Desk Bin | Ryan's DT Portfolio">
+<meta property="og:description" content="My Q2 DT project: a desk bin that clamps onto the edge of my desk, with a trash section for used tissues and a holder for my water bottle. From the old trash holder designs to the full redesign.">
+<meta property="og:url" content="https://rywnswn.github.io/DT-Portfolio/desk-bin.html">
+<meta property="og:image" content="https://rywnswn.github.io/DT-Portfolio/images/desk-bin/bin-render.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;700&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+  <header>
+    <p class="site-title"><a href="index.html">Ryan's DT Portfolio</a></p>
+    <p class="sub">Grade 9 Design Technology</p>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="book-chess-board.html">Book Chess Board</a></li>
+      <li><a href="desk-bin.html" aria-current="page">Desk Bin</a></li>
+      <li><a href="side-projects.html">Side Projects</a></li>
+      <li><a href="past-work.html">Tutorials</a></li>
+      <li><a href="brainstorm.html">Brainstorm</a></li>
+    </ul>
+  </nav>
+
+  <main id="main" class="layout">
+    <div class="page-top">
+      <h1>Desk Bin <span class="tag doing">Q2 project</span></h1>
+      <p class="intro">
+        My Q2 project. A bin that clamps onto the edge of my desk, with a
+        trash section for used tissues and a holder for my water bottle. It
+        started as my trash holder side project. The old design wasn't good,
+        so I did a full custom redesign. Pick a chapter tab to read it.
+      </p>
+    </div>
+
+    <div class="chapter-book">
+      <div class="tabs" role="tablist" aria-label="Project chapters">
+        <button type="button" role="tab" id="tab-problem" aria-controls="problem" aria-selected="true">1. The Problem</button>
+        <button type="button" role="tab" id="tab-old" aria-controls="old" aria-selected="false" tabindex="-1">2. Old Designs</button>
+        <button type="button" role="tab" id="tab-redesign" aria-controls="redesign" aria-selected="false" tabindex="-1">3. Redesign</button>
+        <button type="button" role="tab" id="tab-iteration" aria-controls="iteration" aria-selected="false" tabindex="-1">4. Iteration</button>
+        <button type="button" role="tab" id="tab-next" aria-controls="next" aria-selected="false" tabindex="-1">5. What's Next</button>
+      </div>
+
+      <section id="problem" role="tabpanel" tabindex="0" aria-labelledby="tab-problem">
+        <p class="kicker">Chapter 1</p>
+        <h2>The Problem</h2>
+        <div class="cols">
+          <section>
+            <h3>Used tissues everywhere</h3>
+            <p>
+              My nose runs and I sneeze all the time, and it has been like that
+              my whole life. Used tissues end up in a pile next to me on the
+              desk, so I wanted somewhere right at my desk to put them. This grew
+              out of the "tissue holder under table" idea from the original
+              <a href="brainstorm.html">brainstorm</a>.
+            </p>
+          </section>
+          <section>
+            <h3>Why a clamp</h3>
+            <ul>
+              <li>I thought it was a pretty good solution to having a strong holder, instead of using tape or screwing straight into the desk</li>
+              <li>And I could move it anywhere else if I wanted to</li>
+            </ul>
+            <p>
+              It uses a microphone-style twist clamp, so I did not need to
+              measure the desk. You just screw it tight onto the edge.
+            </p>
+          </section>
+        </div>
+      </section>
+
+      <section id="old" role="tabpanel" tabindex="0" aria-labelledby="tab-old">
+        <p class="kicker">Chapter 2</p>
+        <h2>Old Designs</h2>
+        <div class="boxes even versions">
+          <section class="box">
+            <img src="images/trash-holder/v1-fusion.jpg" loading="lazy" alt="Trash holder version 1 in Fusion 360: a double ring joined by small supports, on a flat arm that ends in a C-shaped desk clamp with a screw hole." width="1740" height="1146">
+            <h3>Version 1 <span class="tag todo">Dropped</span></h3>
+            <p>
+              One clamp with a ring on an arm. The plastic trash bag goes through
+              the ring, which has a hole in the middle. The inner ring has small
+              supports so it stays connected, and a screw in the clamp tightens it
+              onto the desk. I got about halfway in Fusion 360 and then switched to
+              Version 2.
+            </p>
+          </section>
+          <section class="box">
+            <img src="images/trash-holder/part-1.jpg" alt="3D printed trash holder part, black filament, showing the mounting tab and arm." width="1500" height="2000" loading="lazy">
+            <h3>Version 2 <span class="tag todo">Replaced</span></h3>
+            <p>
+              Two clamps, one on each side, with a tub sitting in the middle.
+              I changed to this because it is modular: the clamps can adjust to
+              different tables without redesigning everything. The tub replaces
+              the trash bag.
+            </p>
+          </section>
+        </div>
+        <h3>Making version 2</h3>
+            <p>
+              Modeled in Fusion 360, about a day per part. This is a side
+              project, so I work on it when I am a bit burnt out on the chess
+              board. One part is printed so far (below) and it came out fine.
+              The tub is modeled and printing next. Still to print: the second
+              clamp and 2 screws.
+            </p>
+        <div class="gallery small three">
+          <figure>
+            <img src="images/trash-holder/cover-fusion.jpg" alt="Square cover for the trash holder in Fusion 360, black, with ridges in an X shape from the corners to a small knob in the middle." width="880" height="900" loading="lazy">
+            <figcaption>The cover. Ridges go in an X from the corners to a small knob in the middle.</figcaption>
+          </figure>
+          <figure>
+            <img src="images/trash-holder/screws-fusion.jpg" alt="Two screws for the trash holder clamps, each with a round bumpy head for gripping and a threaded end." width="1292" height="682" loading="lazy">
+            <figcaption>The 2 screws for the clamps. The bumpy heads make them easy to twist by hand.</figcaption>
+          </figure>
+          <figure>
+            <img src="images/trash-holder/part-2.jpg" alt="3D printed trash holder part, black filament, showing the raised lip at the end of the arm." width="1500" height="2000" loading="lazy">
+            <figcaption>Printed part, angle 2</figcaption>
+          </figure>
+        </div>
+        <aside class="note" aria-labelledby="old-testing">
+          <h3 id="old-testing">Testing</h3>
+            <p>
+              Not tested yet. I do not have the screw yet, so the printed part
+              has not been fitted to the clamp, and nobody has used it.
+            </p>
+        </aside>
+      </section>
+
+      <section id="redesign" role="tabpanel" tabindex="0" aria-labelledby="tab-redesign">
+        <p class="kicker">Chapter 3</p>
+        <h2>Redesign: Desk Bin</h2>
+        <div class="cols">
+          <section>
+            <h3>Why I redesigned it</h3>
+            <p>
+              The old design wasn't good, so I made a custom redesign that is
+              much better. It is one bin that hangs on the desk clamp, instead
+              of two clamps with a tub.
+            </p>
+          </section>
+          <section>
+            <h3>The water bottle holder</h3>
+            <p>
+              I have a water bottle on my desk all the time. Now it sits in the
+              bin on the edge of the desk, so it doesn't bother me when I write.
+              The old one didn't have this.
+            </p>
+          </section>
+        </div>
+        <div class="bin-top">
+          <figure>
+            <img src="images/desk-bin/bin-render.jpg" alt="3D render of the desk bin: a long rounded box with a big open trash section on one side and a round bottle hole on the other, with two rails running along the back." width="1200" height="900" loading="lazy">
+            <figcaption>Trash section on the left, bottle hole on the right</figcaption>
+          </figure>
+          <div class="table-wrap">
+            <table class="parts">
+              <caption>The parts</caption>
+              <thead>
+                <tr><th scope="col">Part</th><th scope="col">What it is</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Bin</th><td>About 230 mm wide, 110 mm tall and 90 mm deep. Made for a 1 inch (25.4 mm) desk</td></tr>
+                <tr><th scope="row">Bottle hole</th><td>78 mm across and 60 mm deep</td></tr>
+                <tr><th scope="row">Lip and rib</th><td>A hooked lip and a rib run along the back</td></tr>
+                <tr><th scope="row">Clamp</th><td>C shape that goes over the desk edge, threaded hole in the bottom arm</td></tr>
+                <tr><th scope="row">Screw</th><td>Bumpy head so it is easy to twist by hand</td></tr>
+                <tr><th scope="row">Pad</th><td>Round, goes on the tip of the screw</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="gallery small">
+          <figure>
+            <img src="images/desk-bin/bin-back-render.jpg" alt="3D render of the back of the desk bin, showing the hooked lip along the top edge and a second rib lower down." width="1200" height="900" loading="lazy">
+            <figcaption>The back</figcaption>
+          </figure>
+          <figure>
+            <img src="images/desk-bin/clamp-render.jpg" alt="3D render of the clamp: a C shape with a flat top arm, a bottom arm with a threaded hole, and a hook on the back." width="1200" height="900" loading="lazy">
+            <figcaption>The clamp</figcaption>
+          </figure>
+          <figure>
+            <img src="images/desk-bin/screw-render.jpg" alt="3D render of the screw: a thread about 60 mm long with a round bumpy head at the bottom." width="1200" height="900" loading="lazy">
+            <figcaption>The screw</figcaption>
+          </figure>
+          <figure>
+            <img src="images/desk-bin/pad-render.jpg" alt="3D render of the pad: a flat round disc with a hole in the middle." width="1200" height="900" loading="lazy">
+            <figcaption>The pad</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="iteration" role="tabpanel" tabindex="0" aria-labelledby="tab-iteration">
+        <p class="kicker">Chapter 4</p>
+        <h2>Iteration</h2>
+        <div class="cols">
+          <figure>
+            <a href="images/desk-bin/bin-before-after.png"><img src="images/desk-bin/bin-before-after.png" alt="Before and after renders of the desk bin, 3 mm walls on the left and 2 mm walls on the right. The whole bins look almost the same. Below, each bin is cut open through the trash side with the cut wall shown in orange, and the 2 mm wall is clearly thinner." width="1600" height="1370" loading="lazy"></a>
+            <figcaption>Before and after: it was too expensive, so I made the walls thinner. Click to see it bigger.</figcaption>
+          </figure>
+          <figure>
+            <a href="images/desk-bin/bin-cross-sections-drawing.png"><img src="images/desk-bin/bin-cross-sections-drawing.png" alt="Technical drawing of the desk bin. Top view: 230 mm wide and 90 mm deep, with the round bottle hole on the left and the rounded trash section on the right, and two cut lines A and B. Section A-A through the bottle hole: 110 mm tall, hole 78 mm across and 60 mm deep, solid block underneath, hanging lip at the top of the back and a rib lower down. Section B-B through the trash side: 2 mm walls and a 2 mm floor." width="1148" height="1052" loading="lazy"></a>
+            <figcaption>Cross sections with all the sizes in mm. Click to see it bigger.</figcaption>
+          </figure>
+        </div>
+        <h3>What changed</h3>
+            <ul>
+              <li>When I was designing it, it was too expensive to print, so I made it thinner: the walls went from 3 mm to 2 mm</li>
+              <li>The floor of the trash side is 2 mm too</li>
+              <li>The block under the bottle hole is solid, so it prints as infill</li>
+            </ul>
+      </section>
+
+      <section id="next" role="tabpanel" tabindex="0" aria-labelledby="tab-next">
+        <p class="kicker">Chapter 5</p>
+        <h2>What's Next</h2>
+        <div class="boxes even">
+          <section class="box">
+            <h3>Next steps</h3>
+            <ol>
+              <li>Print the bin, clamp, screw and pad</li>
+              <li>Fit it to my desk with my water bottle in it</li>
+              <li>Use it for a while and note what works and what does not</li>
+              <li>Fix anything that comes up</li>
+            </ol>
+          </section>
+          <section class="box">
+            <h3>How it was modeled</h3>
+            <p>
+              This time it was modeled in Blender, so that's why the
+              screenshots look different from my Fusion ones.
+            </p>
+          </section>
+          <section class="box">
+            <h3>Files</h3>
+            <ul>
+              <li><a href="https://github.com/RywnSwn/DT-Portfolio/blob/main/work/side-projects/desk-bin/bin.stl">bin.stl</a> and <a href="https://github.com/RywnSwn/DT-Portfolio/blob/main/work/side-projects/desk-bin/bin.step">bin.step</a></li>
+              <li><a href="https://github.com/RywnSwn/DT-Portfolio/blob/main/work/side-projects/desk-bin/clamp.stl">clamp.stl</a>, <a href="https://github.com/RywnSwn/DT-Portfolio/blob/main/work/side-projects/desk-bin/screw.stl">screw.stl</a> and <a href="https://github.com/RywnSwn/DT-Portfolio/blob/main/work/side-projects/desk-bin/pad.stl">pad.stl</a></li>
+            </ul>
+          </section>
+        </div>
+      </section>
+
+      <div class="page-turn">
+        <button type="button" id="prev-page"><span aria-hidden="true">&larr;</span> Previous</button>
+        <p id="page-count" aria-live="polite">Page 1 of 5</p>
+        <button type="button" id="next-page">Next <span aria-hidden="true">&rarr;</span></button>
+      </div>
+    </div>
+
+    <aside class="side" aria-labelledby="versions-title">
+      <h2 id="versions-title">The versions</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Version</th><th scope="col">What it was</th><th scope="col">Status</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>One clamp with a ring for a trash bag</td><td><span class="tag todo">Dropped</span></td></tr>
+            <tr><td>2</td><td>Two clamps with a tub in the middle</td><td><span class="tag todo">Replaced</span></td></tr>
+            <tr><td>3</td><td>Desk Bin: trash section and water bottle holder</td><td><span class="tag doing">Modeled</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figure>
+        <img src="images/desk-bin/bin-render.jpg" alt="3D render of the desk bin, version 3." width="1200" height="900">
+        <figcaption>Version 3, the Desk Bin</figcaption>
+      </figure>
+    </aside>
+  </main>
+
+  <footer>
+    <span>Made by me with HTML and CSS. Code is on <a href="https://github.com/RywnSwn/DT-Portfolio">GitHub</a>.</span>
+    <span class="date"><time datetime="2026-12-08">8 Dec 2026</time></span>
+  </footer>
+<script src="script.js"></script>
+</body>
+</html>
