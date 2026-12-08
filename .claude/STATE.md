@@ -43,5 +43,6 @@ Book Chess Board for DT: a chess board that folds in half and slides into a stat
 - Board hinge: living hinge strip, printed knuckle hinge, or bought hinges?
 - How much sliding gap between board and case?
 - Due dates for the project and the portfolio?
+- Desk bin brief (`sources/desk-bin-brief.md`) TBDs: deadline for Q2, printer and filament, trash section size, anyone else it's for, are the success criteria right?
 - Desk bin: how many clamps? Printed yet?
 - Chinese frame: was it oiled? Exact size, wood type, oil type, name of the back and forth sander, date it gets given?

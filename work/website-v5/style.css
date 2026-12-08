@@ -444,6 +444,10 @@ article + article {
   padding-left: 22px;
 }
 
+.boxes.even.brief {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 .photo-pair {
   display: grid;
   grid-template-columns: 220px 220px minmax(0, 1fr);
@@ -754,6 +758,10 @@ main.layout {
   }
 
   .split, .split.photo-left {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .boxes.even.brief {
     grid-template-columns: minmax(0, 1fr);
   }
 

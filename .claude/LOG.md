@@ -2,6 +2,9 @@
 
 One short entry per session. Newest at the top. Only add, never rewrite old entries.
 
+## 2026-12-08 (2)
+- Did: user asked if the desk bin has a design brief. It didn't, so wrote `sources/desk-bin-brief.md` (same headings as the chess brief) from what the user has said, TBD for unknowns, success criteria taken from their reasons. Added chapter "2. The Brief" to `desk-bin.html` (6 boxes, 3 per row), the page now has 6 chapters
+
 ## 2026-12-08
 - Decided (user): the trash holder / desk bin is now my Q2 project, a main design like the chess board. Old design wasn't good, the redesign adds a water bottle holder on the desk edge so the bottle doesn't bother writing
 - Did: new page `desk-bin.html` with chapter tabs (The Problem, Old Designs, Redesign, Iteration, What's Next) and a versions table in the sidebar. Moved the trash holder and desk bin sections there from Side Projects. Added "Desk Bin" to the nav on every page, sitemap entry. Home now has "My main projects" with Q2 Desk Bin and Book Chess Board. Old version 2 next steps list dropped (out of date), new next steps: print, fit with the water bottle, use, fix
